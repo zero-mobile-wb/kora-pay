@@ -90,5 +90,4 @@ blocked_account_extensions = []
 
 [kora.usage_limit]
 enabled = false
-max_transactions = 100
 fallback_if_unavailable = false
