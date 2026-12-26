@@ -1,7 +1,6 @@
 [kora]
 rate_limit = 100
 payment_address = "HeaqgYh7oC4n7VWEmgkxSVmHM4NL8B6qBowBpRSE8itW"
-rpc_url = "${SOLANA_RPC_URL}"
 
 [kora.cache]
 enabled = false
